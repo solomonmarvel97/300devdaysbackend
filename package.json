@@ -11,6 +11,6 @@
   "license": "ISC",
   "dependencies": {
     "qrcode": "^1.5.3",
-    "uuid": "^9.0.1"
+    "uuid": "^14.0.0"
   }
 }
